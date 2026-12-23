@@ -1,0 +1,2188 @@
+{
+  "order": [
+    "10_РАСПИСАНИЯ",
+    "20_ДОКУМЕНТЫ КОЛЛЕДЖА",
+    "50_ВОСПИТАТЕЛЬНАЯ РАБОТА",
+    "57_СОЦИАЛЬНО-ПЕДАГОГИЧЕСКАЯ ПОДДЕРЖКА И ПСИХОЛОГИЧЕСКАЯ ПОМОЩЬ",
+    "58_ПРОФИЛАКТИКА",
+    "60_ИДЕОЛОГИЯ",
+    "65_К ГОДУ БЕЛОРУССКОЙ ЖЕНЩИНЫ",
+    "70_ГЕНОЦИД БЕЛАРУССКОГО НАРОДА В ГОДЫ ВЕЛИКОЙ ОТЕЧЕСТВЕННОЙ ВОЙНЫ",
+    "80_ГЕРОИ БЕЛАРУСИ",
+    "85_НАШИ ДОСТИЖЕНИЯ",
+    "88_ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ УЧАЩИХСЯ",
+    "89_ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ РАБОТНИКОВ",
+    "90_ЗОЖ",
+    "95_ПО ОО БСЖ"
+  ],
+  "titles": {
+    "10_РАСПИСАНИЯ": "РАСПИСАНИЯ",
+    "20_ДОКУМЕНТЫ КОЛЛЕДЖА": "ДОКУМЕНТЫ КОЛЛЕДЖА",
+    "50_ВОСПИТАТЕЛЬНАЯ РАБОТА": "ВОСПИТАТЕЛЬНАЯ РАБОТА",
+    "57_СОЦИАЛЬНО-ПЕДАГОГИЧЕСКАЯ ПОДДЕРЖКА И ПСИХОЛОГИЧЕСКАЯ ПОМОЩЬ": "СОЦИАЛЬНО ПЕДАГОГИЧЕСКАЯ ПОДДЕРЖКА И ПСИХОЛОГИЧЕСКАЯ ПОМОЩЬ",
+    "58_ПРОФИЛАКТИКА": "ПРОФИЛАКТИКА",
+    "60_ИДЕОЛОГИЯ": "ИДЕОЛОГИЯ",
+    "65_К ГОДУ БЕЛОРУССКОЙ ЖЕНЩИНЫ": "К ГОДУ БЕЛОРУССКОЙ ЖЕНЩИНЫ",
+    "70_ГЕНОЦИД БЕЛАРУССКОГО НАРОДА В ГОДЫ ВЕЛИКОЙ ОТЕЧЕСТВЕННОЙ ВОЙНЫ": "ГЕНОЦИД БЕЛАРУССКОГО НАРОДА В ГОДЫ ВЕЛИКОЙ ОТЕЧЕСТВЕННОЙ ВОЙНЫ",
+    "80_ГЕРОИ БЕЛАРУСИ": "ГЕРОИ БЕЛАРУСИ",
+    "85_НАШИ ДОСТИЖЕНИЯ": "НАШИ ДОСТИЖЕНИЯ",
+    "88_ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ УЧАЩИХСЯ": "ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ УЧАЩИХСЯ",
+    "89_ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ РАБОТНИКОВ": "ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ РАБОТНИКОВ",
+    "90_ЗОЖ": "ЗОЖ",
+    "95_ПО ОО БСЖ": "ПО ОО БСЖ"
+  },
+  "stands": {
+    "10_РАСПИСАНИЯ": {
+      "title": "РАСПИСАНИЯ",
+      "isSchedule": true,
+      "files": [],
+      "subfolders": [
+        {
+          "name": "Замены занятий",
+          "title": "Замены занятий",
+          "files": [
+            {
+              "name": "Замены понедельник.url",
+              "ext": "ССЫЛКА",
+              "title": "Замены понедельник",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Замены занятий",
+              "url": "https://saec.by/uchashhemusya/raspisaniya/zameny-zanyatij/zameny-ponedelnik/",
+              "dayOfWeek": 1
+            },
+            {
+              "name": "Замены вторник.url",
+              "ext": "ССЫЛКА",
+              "title": "Замены вторник",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Замены занятий",
+              "url": "https://saec.by/uchashhemusya/raspisaniya/zameny-zanyatij/zameny-vtornik/",
+              "dayOfWeek": 2
+            },
+            {
+              "name": "Замены среда.url",
+              "ext": "ССЫЛКА",
+              "title": "Замены среда",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Замены занятий",
+              "url": "https://saec.by/uchashhemusya/raspisaniya/zameny-zanyatij/zameny-sreda/",
+              "dayOfWeek": 3
+            },
+            {
+              "name": "Замены четверг.url",
+              "ext": "ССЫЛКА",
+              "title": "Замены четверг",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Замены занятий",
+              "url": "https://saec.by/uchashhemusya/raspisaniya/zameny-zanyatij/zameny-chetverg/",
+              "dayOfWeek": 4
+            },
+            {
+              "name": "Замены пятницы.url",
+              "ext": "ССЫЛКА",
+              "title": "Замены пятницы",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Замены занятий",
+              "url": "https://saec.by/uchashhemusya/raspisaniya/zameny-zanyatij/zameny-pyatnicy/",
+              "dayOfWeek": 5
+            },
+            {
+              "name": "Замены суббота.url",
+              "ext": "ССЫЛКА",
+              "title": "Замены суббота",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Замены занятий",
+              "url": "https://saec.by/uchashhemusya/raspisaniya/zameny-zanyatij/zameny-pyatnica/",
+              "dayOfWeek": 6
+            }
+          ]
+        },
+        {
+          "name": "Расписания",
+          "title": "Расписания",
+          "files": [
+            {
+              "name": "1_!Расписание занятий.pdf",
+              "ext": ".pdf",
+              "title": "Расписание занятий",
+              "clicks7d": 0,
+              "hot": true,
+              "subfolder": "Расписания"
+            },
+            {
+              "name": "2_Расписание звонков.pdf",
+              "ext": ".pdf",
+              "title": "Расписание звонков",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Расписания"
+            }
+          ]
+        }
+      ]
+    },
+    "20_ДОКУМЕНТЫ КОЛЛЕДЖА": {
+      "title": "ДОКУМЕНТЫ КОЛЛЕДЖА",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": []
+    },
+    "50_ВОСПИТАТЕЛЬНАЯ РАБОТА": {
+      "title": "ВОСПИТАТЕЛЬНАЯ РАБОТА",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": []
+    },
+    "57_СОЦИАЛЬНО-ПЕДАГОГИЧЕСКАЯ ПОДДЕРЖКА И ПСИХОЛОГИЧЕСКАЯ ПОМОЩЬ": {
+      "title": "СОЦИАЛЬНО ПЕДАГОГИЧЕСКАЯ ПОДДЕРЖКА И ПСИХОЛОГИЧЕСКАЯ ПОМОЩЬ",
+      "isSchedule": false,
+      "files": [
+        {
+          "name": "Педагог-психолог – УО -СГАЭК-.url",
+          "ext": "ССЫЛКА",
+          "title": "Педагог психолог – УО  СГАЭК",
+          "clicks7d": 0,
+          "hot": false,
+          "url": "https://saec.by/spps/pedagog-psixolog2/"
+        },
+        {
+          "name": "Педагог социальный – УО -СГАЭК-.url",
+          "ext": "ССЫЛКА",
+          "title": "Педагог социальный – УО  СГАЭК",
+          "clicks7d": 0,
+          "hot": false,
+          "url": "https://saec.by/spps/pedagog-socialnyj/"
+        },
+        {
+          "name": "Помощь несовершеннолетним, пострадавшим от сексуального насилия и эксплуатации – УО -СГАЭК-.url",
+          "ext": "ССЫЛКА",
+          "title": "Помощь несовершеннолетним, пострадавшим от сексуального насилия и эксплуатации – УО  СГАЭК",
+          "clicks7d": 0,
+          "hot": false,
+          "url": "https://saec.by/pomoshh-nesovershennoletnim-postradavshim-ot-seksualnogo-nasiliya-i-ekspluatacii/"
+        },
+        {
+          "name": "Телефон доверия – УО -СГАЭК-.url",
+          "ext": "ССЫЛКА",
+          "title": "Телефон доверия – УО  СГАЭК",
+          "clicks7d": 0,
+          "hot": false,
+          "url": "https://saec.by/psixologicheskaya-pomoshh-dlya-uchashhixsya/"
+        }
+      ],
+      "subfolders": []
+    },
+    "58_ПРОФИЛАКТИКА": {
+      "title": "ПРОФИЛАКТИКА",
+      "isSchedule": false,
+      "files": [
+        {
+          "name": "1.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "2.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "3.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "4.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "5.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        }
+      ],
+      "subfolders": [
+        {
+          "name": "Антинаркотическая площадка",
+          "title": "Антинаркотическая площадка",
+          "files": [
+            {
+              "name": "Положение 2026.pdf",
+              "ext": ".pdf",
+              "title": "Положение 2026",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Антинаркотическая площадка"
+            },
+            {
+              "name": "Правильный выбор.pdf",
+              "ext": ".pdf",
+              "title": "Правильный выбор",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Антинаркотическая площадка"
+            }
+          ]
+        },
+        {
+          "name": "Ловушки псевдо-лёгкости",
+          "title": "Ловушки псевдо лёгкости",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Ловушки псевдо-лёгкости"
+            }
+          ]
+        },
+        {
+          "name": "Предотвращение краж",
+          "title": "Предотвращение краж",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Предотвращение краж"
+            }
+          ]
+        },
+        {
+          "name": "Профилактика наркомании",
+          "title": "Профилактика наркомании",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "9.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "10.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "11.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "12.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "13.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "14.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "15.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "16.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "17.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            },
+            {
+              "name": "18.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Профилактика наркомании"
+            }
+          ]
+        },
+        {
+          "name": "С 14 лет ты можешь отвечать сам",
+          "title": "С 14 лет ты можешь отвечать сам",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "9.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            },
+            {
+              "name": "10.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "С 14 лет ты можешь отвечать сам"
+            }
+          ]
+        },
+        {
+          "name": "Электронные сигареты",
+          "title": "Электронные сигареты",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Электронные сигареты"
+            }
+          ]
+        }
+      ]
+    },
+    "60_ИДЕОЛОГИЯ": {
+      "title": "ИДЕОЛОГИЯ",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": [
+        {
+          "name": "1_Документы",
+          "title": "Документы",
+          "files": [
+            {
+              "name": "1_Государственная символика Республики Беларусь.url",
+              "ext": "ССЫЛКА",
+              "title": "Государственная символика Республики Беларусь",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Документы",
+              "url": "http://saec.by/gosudarstvennaya-simvolika-rb/"
+            },
+            {
+              "name": "2_Конституция Республики Беларусь.url",
+              "ext": "ССЫЛКА",
+              "title": "Конституция Республики Беларусь",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Документы",
+              "url": "https://president.gov.by/ru/gosudarstvo/constitution"
+            },
+            {
+              "name": "3_Директива № 11 от 2 апреля 2025.url",
+              "ext": "ССЫЛКА",
+              "title": "Директива № 11 от 2 апреля 2025",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Документы",
+              "url": "https://president.gov.by/ru/documents/direktiva-no-11-ot-2-aprela-2025-g"
+            },
+            {
+              "name": "4_Директива №12 от 9 апреля 2025.url",
+              "ext": "ССЫЛКА",
+              "title": "Директива №12 от 9 апреля 2025",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Документы",
+              "url": "https://president.gov.by/fp/v1/630/document-thumb__64630__original/64630.1744203438.7b044f240f.pdf"
+            },
+            {
+              "name": "5_Belarus.by.url",
+              "ext": "ССЫЛКА",
+              "title": "Belarus.by",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Документы",
+              "url": "http://www.belarus.by/ru/"
+            },
+            {
+              "name": "6_Республика Беларусь.url",
+              "ext": "ССЫЛКА",
+              "title": "Республика Беларусь",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Документы",
+              "url": "https://president.gov.by/ru/belarus"
+            }
+          ]
+        },
+        {
+          "name": "2_Беларусь. Государство. Символы. Ценности",
+          "title": "Беларусь. Государство. Символы. Ценности",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "9.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            },
+            {
+              "name": "10.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "2_Беларусь. Государство. Символы. Ценности"
+            }
+          ]
+        },
+        {
+          "name": "Знания сегодня - сила и процветание завтра",
+          "title": "Знания сегодня   сила и процветание завтра",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "9.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            },
+            {
+              "name": "10.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Знания сегодня - сила и процветание завтра"
+            }
+          ]
+        }
+      ]
+    },
+    "65_К ГОДУ БЕЛОРУССКОЙ ЖЕНЩИНЫ": {
+      "title": "К ГОДУ БЕЛОРУССКОЙ ЖЕНЩИНЫ",
+      "isSchedule": false,
+      "files": [
+        {
+          "name": "0.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "1.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "2.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "3.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "4.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "5.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "6.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "7.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "8.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "9.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "10.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "11.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "12.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "13.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "14.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "15.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "16.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "17.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "18.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "19.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "20.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "21.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "22.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "23.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "24.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "25.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "26.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "27.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "28.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "29.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "30.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "31.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "32.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "33.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "34.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "35.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "36.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "37.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "38.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "39.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "40.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "41.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "42.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "43.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "44.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "45.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "46.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "47.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "48.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "49.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "50.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "51.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "52.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "53.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "54.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "55.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "56.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "57.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "58.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        }
+      ],
+      "subfolders": []
+    },
+    "70_ГЕНОЦИД БЕЛАРУССКОГО НАРОДА В ГОДЫ ВЕЛИКОЙ ОТЕЧЕСТВЕННОЙ ВОЙНЫ": {
+      "title": "ГЕНОЦИД БЕЛАРУССКОГО НАРОДА В ГОДЫ ВЕЛИКОЙ ОТЕЧЕСТВЕННОЙ ВОЙНЫ",
+      "isSchedule": false,
+      "files": [
+        {
+          "name": "1_А.jpg",
+          "ext": ".jpg",
+          "title": "А",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "2.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "3.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "4.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "5.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "6.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "7.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "8.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "9.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "10.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "11.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "12.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "13.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "14.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "15.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "Геноцид, Дело №. Спецпроект Генеральной прокуратуры и АТН.pdf",
+          "ext": ".pdf",
+          "title": "Геноцид, Дело №. Спецпроект Генеральной прокуратуры и АТН",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "Из материалов уголовного дела.pdf",
+          "ext": ".pdf",
+          "title": "Из материалов уголовного дела",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "Карты сожженных деревень, лагерей смерти и мест уничтожения (захоронения) населения.pdf",
+          "ext": ".pdf",
+          "title": "Карты сожженных деревень, лагерей смерти и мест уничтожения (захоронения) населения",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "Конвенция.pdf",
+          "ext": ".pdf",
+          "title": "Конвенция",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "Сборник Преступления немецко-фашистских оккупанотв в Беларуси.pdf",
+          "ext": ".pdf",
+          "title": "Сборник Преступления немецко фашистских оккупанотв в Беларуси",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "Совместный проект Генеральной прокуратуры и ИД Беларусь сегодня.pdf",
+          "ext": ".pdf",
+          "title": "Совместный проект Генеральной прокуратуры и ИД Беларусь сегодня",
+          "clicks7d": 0,
+          "hot": false
+        }
+      ],
+      "subfolders": []
+    },
+    "80_ГЕРОИ БЕЛАРУСИ": {
+      "title": "ГЕРОИ БЕЛАРУСИ",
+      "isSchedule": false,
+      "files": [
+        {
+          "name": "1.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "2.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "3.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "4.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "5.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "6.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "7.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "8.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "9.jpg",
+          "ext": ".jpg",
+          "title": "jpg",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "a.jpg",
+          "ext": ".jpg",
+          "title": "a",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "b.jpg",
+          "ext": ".jpg",
+          "title": "b",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "c.jpg",
+          "ext": ".jpg",
+          "title": "c",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "d.jpg",
+          "ext": ".jpg",
+          "title": "d",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "e.jpg",
+          "ext": ".jpg",
+          "title": "e",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "f.jpg",
+          "ext": ".jpg",
+          "title": "f",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "g.jpg",
+          "ext": ".jpg",
+          "title": "g",
+          "clicks7d": 0,
+          "hot": false
+        },
+        {
+          "name": "h.jpg",
+          "ext": ".jpg",
+          "title": "h",
+          "clicks7d": 0,
+          "hot": false
+        }
+      ],
+      "subfolders": []
+    },
+    "85_НАШИ ДОСТИЖЕНИЯ": {
+      "title": "НАШИ ДОСТИЖЕНИЯ",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": []
+    },
+    "88_ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ УЧАЩИХСЯ": {
+      "title": "ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ УЧАЩИХСЯ",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": [
+        {
+          "name": "1_Нормативно-правовая документация",
+          "title": "Нормативно правовая документация",
+          "files": [
+            {
+              "name": "Гарантии и компенсации молодым специалистам.pdf",
+              "ext": ".pdf",
+              "title": "Гарантии и компенсации молодым специалистам",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Информация о вышестоящих профсоюзных органах.pdf",
+              "ext": ".pdf",
+              "title": "Информация о вышестоящих профсоюзных органах",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Концепция информационной работы.pdf",
+              "ext": ".pdf",
+              "title": "Концепция информационной работы",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Положение о персональных данных ППО.pdf",
+              "ext": ".pdf",
+              "title": "Положение о персональных данных ППО",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Положение о ППО (2026).pdf",
+              "ext": ".pdf",
+              "title": "Положение о ППО (2026)",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Положение о фонде помощи 2026.pdf",
+              "ext": ".pdf",
+              "title": "Положение о фонде помощи 2026",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Права и обязанности члена профсоюза.pdf",
+              "ext": ".pdf",
+              "title": "Права и обязанности члена профсоюза",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Соглашение 2026.pdf",
+              "ext": ".pdf",
+              "title": "Соглашение 2026",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            },
+            {
+              "name": "Устав.pdf",
+              "ext": ".pdf",
+              "title": "Устав",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "1_Нормативно-правовая документация"
+            }
+          ]
+        },
+        {
+          "name": "@Стипендиаты",
+          "title": "Стипендиаты",
+          "files": []
+        },
+        {
+          "name": "@Фотоотчет",
+          "title": "Фотоотчет",
+          "files": []
+        }
+      ]
+    },
+    "89_ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ РАБОТНИКОВ": {
+      "title": "ПЕРВИЧНАЯ ПРОФСОЮЗНАЯ ОРГАНИЗАЦИЯ РАБОТНИКОВ",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": []
+    },
+    "90_ЗОЖ": {
+      "title": "ЗОЖ",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": [
+        {
+          "name": "Известные спорстмены",
+          "title": "Известные спорстмены",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "9.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "10.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "11.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "12.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "13.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "14.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "15.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "16.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "17.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "18.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "19.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "20.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "21.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "22.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            },
+            {
+              "name": "23.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Известные спорстмены"
+            }
+          ]
+        },
+        {
+          "name": "Спорт, виды спорта",
+          "title": "Спорт, виды спорта",
+          "files": [
+            {
+              "name": "1.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "2.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "3.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "4.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "5.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "6.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "7.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "8.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "9.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "10.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "11.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "12.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "13.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "14.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "15.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "16.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "17.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "18.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "19.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "20.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "21.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "22.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "23.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "24.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "25.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "26.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "27.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "28.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "29.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "30.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "31.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            },
+            {
+              "name": "32.jpg",
+              "ext": ".jpg",
+              "title": "jpg",
+              "clicks7d": 0,
+              "hot": false,
+              "subfolder": "Спорт, виды спорта"
+            }
+          ]
+        }
+      ]
+    },
+    "95_ПО ОО БСЖ": {
+      "title": "ПО ОО БСЖ",
+      "isSchedule": false,
+      "files": [],
+      "subfolders": []
+    }
+  }
+}

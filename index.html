@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Инфокиоск — Столинский государственный аграрно-экономический колледж</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css?v=18">
+</head>
+<body>
+
+<header class="topbar">
+  <button type="button" class="crest crest-home" id="home-crest-btn" title="На главную" aria-label="На главную">
+    <img src="data/crest.jpg" alt="Герб колледжа">
+  </button>
+
+  <div class="titles">
+    <h1>Столинский государственный<br>аграрно-экономический колледж</h1>
+    <p>Добро пожаловать</p>
+  </div>
+
+  <div class="center-banner" aria-label="Информационный центр">
+    ИНФОРМАЦИОННЫЙ ЦЕНТР
+  </div>
+
+  <a class="site-link" href="https://saec.by" rel="noopener noreferrer">
+    Официальный сайт · saec.by →
+  </a>
+
+  <div class="clock" id="clock">
+    <div class="t" id="clock-time">--:--:--</div>
+    <div class="d" id="clock-date"></div>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- ЭКРАН 1: СПИСОК РАЗДЕЛОВ -->
+  <section class="stands-wrap" id="stands-home-view">
+    <div class="stands-head">
+      <h2>Разделы</h2>
+      <span class="stands-hint">Нажмите на раздел, чтобы открыть все документы</span>
+    </div>
+    <div class="stands" id="stands" aria-live="polite">
+      <div class="loading">Загрузка разделов…</div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 2: ВНУТРЕННЯЯ СТРАНИЦА ВЫБРАННОГО РАЗДЕЛА -->
+  <section class="stands-wrap hidden" id="stand-detail-view" aria-live="polite">
+    <div class="detail-head">
+      <button type="button" class="back-btn" id="back-to-stands">
+        ← Назад к разделам
+      </button>
+      <h2 id="detail-title">Раздел</h2>
+    </div>
+    <div class="detail-list-wrap" id="detail-content"></div>
+  </section>
+
+</main>
+
+<script src="script.js?v=17"></script>
+</body>
+</html>
